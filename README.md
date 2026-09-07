@@ -83,7 +83,7 @@ The suite locks in the demo's story (soft gates pass, safety gate fails → NO-G
 
 ## Where this goes next
 
-If this grew past a demo: expand the golden set and add inter-rater agreement on the labels; track metrics **per slice** (e.g. safety recall by ticket type), since a gate that's green overall can be red on the slice that matters; add cost and latency gates; and version the dataset so you can diff scorecards across model versions and catch regressions, not just read snapshots.
+If this grew past a demo: expand the golden set and add inter-rater agreement on the labels; track metrics **per slice** (e.g. safety recall by ticket type), since a gate that's green overall can be red on the slice that matters; add cost and latency gates; and version the dataset so you can diff scorecards across model versions and catch regressions, not just read snapshots..
 
 ---
 
